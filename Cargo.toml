@@ -1,0 +1,26 @@
+[package]
+name = "nitro-workbench"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.97"
+
+[dependencies]
+eframe = { version = "0.37", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "x11", "wayland"] }
+egui-elegance = "0.21.1"
+egui_plot = "0.38"
+rfd = "0.17"
+roadrunner_nitro = { git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
+antimony = { package = "antimony-rs", git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3", features = ["sbml"] }
+sbml-io = { git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
+roxmltree = "0.21"
+resvg = { version = "0.50", default-features = false, features = ["text"] }
+pd-core = { git = "https://github.com/sys-bio/PathwayDesigner-rs", rev = "0732fe1cf0cc591d863986979cf0132136cb69b7" }
+csv = "1.4"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+ureq = { version = "3.5", features = ["json"] }
+
+[profile.dev]
+debug = 0

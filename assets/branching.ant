@@ -1,0 +1,11 @@
+model branching_pathway()
+  compartment vessel = 1;
+  species S in vessel, I in vessel, P in vessel, Q in vessel;
+
+  convert: S => I; k_convert * S;
+  main: I => P; k_main * I;
+  branch: I => Q; k_branch * I;
+
+  S = 10; I = 0; P = 0; Q = 0;
+  k_convert = 0.36; k_main = 0.19; k_branch = 0.10;
+end

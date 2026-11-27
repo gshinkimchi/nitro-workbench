@@ -1,0 +1,5 @@
+/target/
+/dist/
+/pitch/
+/.impeccable/
+.DS_Store
