@@ -178,9 +178,9 @@ source = "git+https://github.com/sys-bio/PathwayDesigner-rs?rev=0732fe1cf0cc591d
 [[package]]
 name = "antimony-rs"
 version = "0.1.0"
-source = "git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
+source = "git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
 dependencies = [
- "sbml-io 0.1.0 (git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
+ "sbml-io 0.1.0 (git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
 ]
 
 [[package]]
@@ -2741,7 +2741,7 @@ dependencies = [
 name = "nitro-workbench"
 version = "0.3.0"
 dependencies = [
- "antimony-rs 0.1.0 (git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
+ "antimony-rs 0.1.0 (git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
  "csv",
  "eframe",
  "egui-elegance",
@@ -2752,7 +2752,7 @@ dependencies = [
  "rfd",
  "roadrunner_nitro",
  "roxmltree",
- "sbml-io 0.1.0 (git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
+ "sbml-io 0.1.0 (git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
  "serde",
  "serde_json",
  "tempfile",
@@ -3769,9 +3769,9 @@ dependencies = [
 [[package]]
 name = "roadrunner_nitro"
 version = "0.2.0"
-source = "git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
+source = "git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
 dependencies = [
- "antimony-rs 0.1.0 (git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
+ "antimony-rs 0.1.0 (git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
  "cranelift-codegen",
  "cranelift-frontend",
  "cranelift-jit",
@@ -3780,7 +3780,7 @@ dependencies = [
  "diffsol",
  "nalgebra",
  "rayon",
- "sbml-io 0.1.0 (git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
+ "sbml-io 0.1.0 (git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3)",
 ]
 
 [[package]]
@@ -3915,7 +3915,7 @@ dependencies = [
 [[package]]
 name = "sbml-io"
 version = "0.1.0"
-source = "git+https://github.com/gshinkim/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
+source = "git+https://github.com/gshinkimchi/libroadrunner_nitro?rev=82def4dd8429ec10c037959780c0e2be4747eab3#82def4dd8429ec10c037959780c0e2be4747eab3"
 dependencies = [
  "roxmltree",
 ]

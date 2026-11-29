@@ -9,9 +9,9 @@ eframe = { version = "0.37", default-features = false, features = ["accesskit", 
 egui-elegance = "0.21.1"
 egui_plot = "0.38"
 rfd = "0.17"
-roadrunner_nitro = { git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
-antimony = { package = "antimony-rs", git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3", features = ["sbml"] }
-sbml-io = { git = "https://github.com/gshinkim/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
+roadrunner_nitro = { git = "https://github.com/gshinkimchi/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
+antimony = { package = "antimony-rs", git = "https://github.com/gshinkimchi/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3", features = ["sbml"] }
+sbml-io = { git = "https://github.com/gshinkimchi/libroadrunner_nitro", rev = "82def4dd8429ec10c037959780c0e2be4747eab3" }
 roxmltree = "0.21"
 resvg = { version = "0.50", default-features = false, features = ["text"] }
 pd-core = { git = "https://github.com/sys-bio/PathwayDesigner-rs", rev = "0732fe1cf0cc591d863986979cf0132136cb69b7" }

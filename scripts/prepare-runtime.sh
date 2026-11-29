@@ -24,7 +24,7 @@ esac
 
 if [[ ! -d "$source_dir/.git" && ! -f "$source_dir/.git" ]]; then
     git init "$source_dir"
-    git -C "$source_dir" fetch --depth 1 https://github.com/gshinkim/libroadrunner_nitro.git "$revision"
+    git -C "$source_dir" fetch --depth 1 https://github.com/gshinkimchi/libroadrunner_nitro.git "$revision"
     git -C "$source_dir" checkout --detach FETCH_HEAD
 fi
 if [[ "$(git -C "$source_dir" rev-parse HEAD)" != "$revision" ]]; then

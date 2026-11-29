@@ -1,6 +1,6 @@
 # Nitro Workbench
 
-A native SBML and Antimony workbench built with egui, egui-elegance, and [RoadRunner Nitro](https://github.com/gshinkim/libroadrunner_nitro).
+A native SBML and Antimony workbench built with egui, egui-elegance, and [RoadRunner Nitro](https://github.com/gshinkimchi/libroadrunner_nitro).
 
 ## Open the app
 
@@ -26,7 +26,7 @@ From **Projects → Import → SB-modeling-agent workspace**, choose the reposit
 4. Choose **Run simulation** or press **Cmd/Ctrl+Enter**. Use **Data** to inspect the time course. **Export** saves CSV, SVG, or a 2× PNG. Choose **Steady state** to plot the approach to a fixed point, with a marker when the trajectory settles. The chart reports a partial trajectory when the integrator reaches only part of the requested interval. The **Model** menu exports SBML or saves the Nitro state.
 5. Open **Analysis** for steady state, structure matrices, Jacobians, eigenvalues, frequency response, elasticity, metabolic control, and parameter scans. Export any result as CSV or use **Model → Export run report** for a Markdown summary.
 
-Nitro uses [PathwayDesigner-rs](https://github.com/sys-bio/PathwayDesigner-rs) to read complete SBML layouts and arrange ordinary models. Imported layouts retain primary node positions, compartment frames, and available reactant and product routes. Large or unsupported automatic layouts can fall back to Nitro's own layout. The projects screen takes its searchable, document-first structure from [SB-modeling-agent](https://github.com/gshinkim/SB-modeling-agent).
+Nitro uses [PathwayDesigner-rs](https://github.com/sys-bio/PathwayDesigner-rs) to read complete SBML layouts and arrange ordinary models. Imported layouts retain primary node positions, compartment frames, and available reactant and product routes. Large or unsupported automatic layouts can fall back to Nitro's own layout. The projects screen takes its searchable, document-first structure from [SB-modeling-agent](https://github.com/gshinkimchi/SB-modeling-agent).
 
 ## Assistant
 
